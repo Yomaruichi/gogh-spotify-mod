@@ -18,3 +18,7 @@ gogh_Data/
 .env
 .env.*
 !.env.example
+
+# Private AI notes. The taste skill recreates .taste-skill/ when it runs.
+ai-notes/
+.taste-skill/
